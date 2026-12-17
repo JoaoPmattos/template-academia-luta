@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://seudominio.com.br/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image><image:loc>https://seudominio.com.br/img/og-sua-academia.jpg</image:loc></image:image>
+    <image:image><image:loc>https://seudominio.com.br/img/mestre-2.webp</image:loc></image:image>
+    <image:image><image:loc>https://seudominio.com.br/img/mestre-1.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/muay-thai/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image><image:loc>https://seudominio.com.br/img/slide-muaythai-1152.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/jiu-jitsu/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image><image:loc>https://seudominio.com.br/img/slide-jiu-1200.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/luta-infantil/</loc>
+    <lastmod>2026-11-24</lastmod>
+    <image:image><image:loc>https://seudominio.com.br/img/kids-900.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/unidade-zona-sul/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/unidade-centro/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/unidade-zona-norte/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+  <url>
+    <loc>https://seudominio.com.br/politica-de-privacidade/</loc>
+    <lastmod>2026-11-24</lastmod>
+  </url>
+</urlset>

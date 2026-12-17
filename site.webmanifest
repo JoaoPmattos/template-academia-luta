@@ -1,0 +1,13 @@
+{
+  "name": "Sua Academia – Muay Thai e Jiu-Jitsu na sua cidade",
+  "short_name": "Sua Academia",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0b0b0c",
+  "theme_color": "#0b0b0c",
+  "icons": [
+    { "src": "/img/logo.webp", "sizes": "150x150", "type": "image/webp" },
+    { "src": "/img/logo.jpg", "sizes": "150x150", "type": "image/jpeg" }
+  ]
+}
